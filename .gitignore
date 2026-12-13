@@ -1,0 +1,15 @@
+# API secrets
+.env
+
+# Python virtual environment
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Generated FAISS database
+vector_db/
+
+# Environment files
+.env.*
